@@ -1,0 +1,1 @@
+We want to start off with making the character able to move around and move his head.Then make it so you can carry a gun model and then fire it and use hitscan to take out alien models then we can see if the hitscan works.
